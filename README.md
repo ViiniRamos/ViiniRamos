@@ -45,9 +45,6 @@ Plataforma educacional para estudantes do Ensino Médio, reunindo simulados, que
 **🤖 Prospect AI**
 Extensão para navegador em desenvolvimento, criada para auxiliar na prospecção de clientes por meio da análise de empresas e automação de tarefas.
 
-**⚡ Jarvis**
-Projeto experimental de um assistente pessoal baseado em inteligência artificial, explorando IA local, voz, memória, automação e integração entre diferentes sistemas.
-
 **🏢 Triarca**
 Equipe de desenvolvimento e criação de soluções digitais, atuando na criação de projetos Web, identidade visual e experiências digitais.
 
